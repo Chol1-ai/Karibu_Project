@@ -1,0 +1,42 @@
+:root {
+  /* Sidebars Colors */
+  --primary: #083704;
+  --secondary: #083305;
+  --accent: #098206;
+  --accent-dark: #00d320;
+
+  /* Status Colors */
+  --success: #27ae60;
+  --danger: #f91d04;
+  --warning: #f1c40f;
+
+  /* Backgrounds */
+  --bg-light: #f4f7f6d1;
+  --bg-card: #ffffffc5;
+
+  /* Text */
+  --text-main: #2d362d;
+  --text-muted: #32067e;
+
+  /* UI */
+  --radius: 12px;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-light);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}

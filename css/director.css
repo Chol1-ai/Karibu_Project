@@ -1,0 +1,17 @@
+.stat-revenue {
+  border-bottom: 4px solid var(--success);
+}
+.stat-roi {
+  border-bottom: 4px solid var(--accent);
+}
+.stat-expenses {
+  border-bottom: 4px solid var(--danger);
+}
+.card small {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+.logout {
+  color: #0408f8;
+  margin-top: auto;
+}

@@ -1,0 +1,36 @@
+.sales-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+/* Sidebar customization for Sales Agent */
+.sidebar {
+  background: #052a02; 
+}
+
+/* Form layout spacing */
+.field {
+  margin-bottom: 0.5rem;
+}
+
+/* For Credit sales */
+.badge-warning {
+  background: #fff9db;
+  color: #f08c00; 
+}
+
+/* For Cash sales */
+.badge-success {
+  background: #e6fffa;
+  color: #27ae60; 
+}
+
+section {
+  scroll-margin-top: 20px;
+}

@@ -1,0 +1,110 @@
+.login-body {
+  min-height: 100vh;
+ background-color: rgb(2, 38, 8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Login Card */
+.login-card {
+  width: 100%;
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.801);
+  padding: 3rem 2.8rem;
+ 
+}
+
+/* Title */
+.login-card h1 {
+  text-align: center;
+  font-size: 1.9rem;
+  font-weight: 700;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 0.70rem;
+  margin: 0.5rem 0 1.5rem;
+}
+
+/* Form */
+.form-group {
+  margin-bottom: 1.4rem;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 0.4rem;
+  display: block;
+}
+
+/* Inputs */
+.input-group {
+  position: relative;
+}
+
+.input-group i {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 14px 14px 14px 42px;
+  border-radius: 10px;
+  border: 1px solid #0738f8;
+  font-size: 0.95rem;
+  background: #fff;
+}
+
+/* Options */
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1.5rem 0 2rem;
+  font-size: 0.85rem;
+}
+
+.options label {
+  display: flex;
+  gap: 6px;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 15px;
+  border-radius: 100px;
+  border: none;
+  background: rgb(5, 56, 10);
+  color: white;
+  font-size: 1rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+
+/* logo */
+.login-logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.9rem;
+}
+
+.login-logo img {
+  max-width: 150px; 
+  height: auto;
+  filter: drop-shadow black;
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Director Dashboard | KGL</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/director.css">
+</head>
+<body>
+<div class="wrapper">
+  <aside class="sidebar">
+    <h2><i class="fas fa-chart-pie"></i>KGL Director</h2>
+    <a href="#" class="active">Overview</a>
+    <a href="#">Branch Analytics</a>
+    <a href="#">ROI Reports</a>
+    <a style="margin-top: auto; color: #ff7675;" href="login.html">
+        <i class="fas fa-sign-out-alt"></i> Logout
+    </a>
+  </aside>
+
+  <main class="main">
+    <header>
+      <h1>Director's Dashboard</h1>
+      <p>Financial Performance & Analytics</p>
+    </header>
+
+    <div class="card-grid">
+      <div class="card" style="border-bottom: 4px solid var(--success)">
+        <h3>Total Revenue</h3>
+        <p>UGX 120.4M</p>
+      </div>
+      <div class="card" style="border-bottom: 4px solid var(--danger)">
+        <h3>Total Expenses</h3>
+        <p>UGX 45.8M</p>
+      </div>
+      <div class="card" style="border-bottom: 4px solid var(--accent)">
+        <h3>Net ROI</h3>
+        <p>1.62x</p>
+      </div>
+    </div>
+
+    <section class="table-section">
+      <h2>Branch Performance Metrics</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Branch</th>
+            <th>Revenue (UGX)</th>
+            <th>Expenses</th>
+            <th>Net Profit</th>
+            <th>ROI</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Maganjo</strong></td>
+            <td>65,000,000</td>
+            <td>22,000,000</td>
+            <td>43,000,000</td>
+            <td>1.95</td>
+            <td><span class="badge badge-success">Profitable</span></td>
+          </tr>
+          <tr>
+            <td><strong>Matugga</strong></td>
+            <td>55,450,000</td>
+            <td>23,800,000</td>
+            <td>31,650,000</td>
+            <td>1.32</td>
+            <td><span class="badge badge-warning">Stable</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Manager | KGL Operations</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/manager.css">
+</head>
+<body>
+<div class="wrapper">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2><i class="fas fa-tasks"></i> KGL Manager</h2>
+    <a href="#inventory-section"><i class="fas fa-warehouse"></i> Inventory & Staff</a>
+    <a href="#procurement-section" class="active"><i class="fas fa-truck-loading"></i> Record Procurement</a>
+    <a style="margin-top: auto; color: #ff7675;" href="login.html">
+        <i class="fas fa-sign-out-alt"></i> Logout
+    </a>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+    <header>
+      <h1>Welcome manager</h1>
+      <p>Manage branch stock and dealer supplies</p>
+    </header>
+
+    <!-- 1. PROCUREMENT ENTRY SECTION -->
+    <section id="procurement-section" class="table-section" style="border-top: 4px solid var(--accent); margin-bottom: 3rem;">
+      <h2><i class="fas fa-plus-circle"></i> Record New Produce Procurement</h2>
+      <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 1.5rem;">Register incoming stock from dealers</p>
+      
+      <form class="card" style="box-shadow: none; border: 1px solid #eee;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
+          
+          <div class="field">
+            <label>Produce Name</label>
+            <input type="text" placeholder="e.g. Grain Maize" required />
+          </div>
+
+          <div class="field">
+            <label>Type of Produce</label>
+            <select required>
+              <option value="">Select Category...</option>
+              <option>Maize</option>
+              <option>Beans</option>
+              <option>Millet</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label>Tonnage (Kgs)</label>
+            <input type="number" placeholder="Min 100kg" min="100" required />
+          </div>
+
+          <div class="field">
+            <label>Cost Price (UGX)</label>
+            <input type="number" placeholder="Total purchase cost" required />
+          </div>
+
+          <div class="field">
+            <label>Dealer Name</label>
+            <input type="text" placeholder="Supplier name" required />
+          </div>
+
+          <div class="field">
+            <label>Receiving Branch</label>
+            <select required>
+              <option>Maganjo</option>
+              <option>Matugga</option>
+            </select>
+          </div>
+
+        </div>
+        <button type="submit" class="primary" style="margin-top: 1rem; width: 100%;">
+            <i class="fas fa-save"></i> Register Procurement
+        </button>
+      </form>
+    </section>
+
+    <!-- 2. INVENTORY & STAFF SECTION -->
+    <section id="inventory-section">
+      <div class="card-grid">
+        <div class="card">
+          <h3>Current Total Stock</h3>
+          <p>12,840 Kg</p>
+        </div>
+        <div class="card">
+          <h3>Staff Presence</h3>
+          <p>14 / 16 Active</p>
+        </div>
+      </div>
+
+      <div class="table-section">
+        <h2>Live Inventory Status</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Produce</th>
+              <th>Weight (Kg)</th>
+              <th>Branch</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Grain Maize</strong></td>
+              <td>4,500</td>
+              <td>Maganjo</td>
+              <td><span class="badge badge-success">Sufficient</span></td>
+            </tr>
+            <tr>
+              <td><strong>Soya Beans</strong></td>
+              <td>85</td>
+              <td>Matugga</td>
+              <td><span class="badge badge-danger">Low Stock</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+</div>
+</body>
+</html>

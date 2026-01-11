@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sales Agent Terminal | KGL</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/agent.css">
+</head>
+<body>
+<div class="wrapper">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2><i class="fas fa-cart-shopping"></i>Sales Agent</h2>
+    <a href="#sales-terminal" class="active"><i class="fas fa-cash-register"></i> Sell Produce</a>
+    <a href="#inventory-check"><i class="fas fa-boxes-stacked"></i> Inventory Check</a>
+    <a href="#my-sales"><i class="fas fa-file-invoice-dollar"></i> My Sales Check</a>
+    <a style="margin-top: auto; color: #ff7675;" href="login.html">
+        <i class="fas fa-sign-out-alt"></i> Logout
+    </a>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+    <header>
+      <h1>Sales Terminal</h1>
+    </header>
+
+    <!-- Agent Daily Stats -->
+    <div class="card-grid">
+      <div class="card">
+        <h3>My Sales Today</h3>
+        <p>UGX 1,250,000</p>
+        <small class="badge badge-success">08 Transactions</small>
+      </div>
+      <div class="card">
+        <h3>Active Credits</h3>
+        <p>UGX 450,000</p>
+        <small class="badge badge-warning">03 Pending</small>
+      </div>
+      <div class="card">
+        <h3>Target Progress</h3>
+        <p>75%</p>
+        <small>Monthly Goal: 20M</small>
+      </div>
+    </div>
+
+    <!-- 1. SELL PRODUCE SECTION -->
+    <section id="sales-terminal" class="table-section" style="border-top: 4px solid var(--accent);">
+      <h2><i class="fas fa-plus-circle"></i> New Sale Transaction</h2>
+      <form class="card" style="box-shadow: none; border: 1px solid #eee;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.2rem;">
+          <div class="field">
+            <label>Produce</label>
+            <select required>
+                <option value="">Select Item...</option>
+                <option>Maize Grain</option>
+                <option>Soya Beans</option>
+                <option>Cow Peas</option>
+                <option>Millet</option>
+                <option>Sorgham</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Weight (Kgs)</label>
+            <input type="number" placeholder="Enter quantity" required />
+          </div>
+          <div class="field">
+            <label>Buyer Name</label>
+            <input type="text" placeholder="Customer name" required />
+          </div>
+          <div class="field">
+            <label>Payment Type</label>
+            <select required>
+                <option>Full Cash</option>
+                <option>Credit/Deferred</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="primary" style="margin-top: 1rem; width: 100%;">Complete Transaction</button>
+      </form>
+    </section>
+
+    <!-- 2. INVENTORY CHECK SECTION -->
+    <section id="inventory-check" class="table-section" style="margin-top: 2rem;">
+      <h2><i class="fas fa-warehouse"></i> Real-time Stock Check</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Item Name</th>
+            <th>Current Stock (Kg)</th>
+            <th>Unit Price (UGX)</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Maize Grain</strong></td>
+            <td>4,500 Kg</td>
+            <td>1,200</td>
+            <td><span class="badge badge-success">Available</span></td>
+          </tr>
+          <tr>
+            <td><strong>Soya Beans</strong></td>
+            <td>85 Kg</td>
+            <td>3,500</td>
+            <td><span class="badge badge-danger">Low Stock</span></td>
+          </tr>
+          <tr>
+            <td><strong>Cow Peas</strong></td>
+            <td>1,200 Kg</td>
+            <td>2,800</td>
+            <td><span class="badge badge-success">Available</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 3. MY SALES HISTORY SECTION -->
+    <section id="my-sales" class="table-section" style="margin-top: 2rem;">
+      <h2><i class="fas fa-history"></i> My Recent Sales History</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Time</th>
+            <th>Customer</th>
+            <th>Produce</th>
+            <th>Qty</th>
+            <th>Total Paid</th>
+            <th>Type</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>10:45 AM</td>
+            <td>John Katende</td>
+            <td>Maize Grain</td>
+            <td>50 Kg</td>
+            <td>60,000</td>
+            <td><span class="badge badge-success">Cash</span></td>
+          </tr>
+          <tr>
+            <td>09:30 AM</td>
+            <td>Sarah Obbo</td>
+            <td>Soya Beans</td>
+            <td>10 Kg</td>
+            <td>35,000</td>
+            <td><span class="badge badge-warning">Credit</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+</div>
+</body>
+</html>

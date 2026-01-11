@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>System Login</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/login.css" />
+  </head>
+
+  <body class="login-body">
+    <div class="login-card">
+      <!-- Logo -->
+      <div class="login-logo">
+        <img width="" height="" src="KGL_logo.png" alt="Karibu Groceries LTD" />
+      </div>
+
+      <h1>System Login</h1>
+      <p class="subtitle"></p>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label>Access Level</label>
+          <div class="input-group">
+            <i class="fas fa-user-shield"></i>
+            <select id="role" required>
+              <option value="" disabled selected></option>
+              <option value="director">Director</option>
+              <option value="manager">Manager</option>
+              <option value="agent">Sales Agent</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Username</label>
+          <div class="input-group">
+            <i class="fas fa-user"></i>
+            <input type="text" placeholder="Enter username" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <div class="input-group password">
+            <i class="fas fa-lock"></i>
+            <input type="password" placeholder="••••••••" required />
+          </div>
+        </div>
+        <button type="submit" class="login-btn">
+          Login<i class="fas fa-arrow-right"></i>
+        </button>
+      </form>
+    </div>
+    <script src="../js/app.js"></script>
+  </body>
+</html>
